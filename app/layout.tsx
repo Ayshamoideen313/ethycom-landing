@@ -25,9 +25,6 @@ export const metadata: Metadata = {
   title: "Ethycom — Furniture & Electronics on 0% Interest EMI",
   description:
     "Furniture and electronics for your modern home, with 0% interest in-house EMI. 5 branches across Malappuram.",
-  icons: {
-    icon: "/e-logo.png",
-  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
