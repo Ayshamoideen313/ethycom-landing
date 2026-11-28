@@ -16,6 +16,8 @@ import ImageGallery, { type GalleryImage } from "./ImageGallery";
 
 // KEEP YOUR OWN LIST HERE: paste your real photo paths and captions over this example
 const workPhotos: GalleryImage[] = [
+  { src: "/ethycom-logo-slide.png", caption: "Ethycom" },
+  { src: "/taglineslide.png", caption: "The Choice of Ethical Installment" },
   { src: "/furniture.png", caption: "Furniture available" },
   { src: "/electronics.png", caption: "Electronics available" },
   { src: "/furnitures.png", caption: "New arrivals" },

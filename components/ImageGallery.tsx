@@ -54,7 +54,7 @@ export default function ImageGallery({
   return (
     <div>
       <div
-        className={`relative ${aspectClass} rounded-2xl overflow-hidden bg-background shadow-lg`}
+        className={`relative w-full ${aspectClass} rounded-2xl overflow-hidden bg-background shadow-lg`}
       >
         {images.map(
           (image, index) =>
@@ -98,7 +98,7 @@ export default function ImageGallery({
 
       <div
         ref={stripRef}
-        className="relative flex gap-2 md:gap-3 overflow-x-auto p-1.5 mt-3 scrollbar-styled"
+        className="relative flex gap-2 md:gap-3 overflow-x-auto p-1.5 mt-3 scrollbar-styled [&>button:first-child]:ml-auto [&>button:last-child]:mr-auto"
       >
         {images.map((image, index) => (
           <button
