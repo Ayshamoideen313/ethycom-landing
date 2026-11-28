@@ -12,7 +12,7 @@ const displayFont = Fraunces({
 const bodyFont = Plus_Jakarta_Sans({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: "variable",
 });
 
 const malayalamFont = Noto_Sans_Malayalam({

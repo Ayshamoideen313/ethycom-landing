@@ -119,7 +119,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="inline-block text-center bg-hero-dark text-white rounded-full px-4 py-2.5 text-md font-bold"
+              className="inline-block  text-center bg-hero-dark text-white rounded-full px-4 py-2.5 text-md font-bold"
             >
               Chat with us
             </a>

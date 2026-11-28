@@ -8,36 +8,31 @@ const branches = [
     name: "Kondotty",
     area: "Muthuvallur",
     address: "Near Jumamasjid, Malappuram - 673638",
-    image:
-      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=600&auto=format&fit=crop",
+    image: "/ethycom-kondotty.png",
   },
   {
     name: "Edavanna",
     area: "Mundengara",
     address: "Malanghad, Malappuram - 676541",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600&auto=format&fit=crop",
+    image: "/ethycom-edavanna.png",
   },
   {
     name: "Kottakkal",
     area: "Chappanangadi",
     address: "HS Padi, Malappuram - 676503",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+    image: "/ethycom-kottakkal.png",
   },
   {
     name: "Puthanathani",
     area: "Parakall",
     address: "Kanmanam, Malappuram - 676551",
-    image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=600&auto=format&fit=crop",
+    image: "/ethycom-puthanathani.png",
   },
   {
     name: "Tirur",
     area: "Tarif Bazar",
     address: "Tirur Market Road, Malappuram - 676101",
-    image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+    image: "/ethycom-tirur.png",
   },
 ];
 
