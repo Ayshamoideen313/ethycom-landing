@@ -159,12 +159,12 @@ export default function TrustStrip() {
         </h2>
       </div>
 
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] gap-10 lg:gap-20">
+      <div className="grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1.3fr)] gap-10 lg:gap-20">
         {/* Left: photo gallery, sticky on desktop */}
         <div className="lg:sticky lg:top-24 lg:self-start">
           <ImageGallery
             images={workPhotos}
-            aspectClass="aspect-4/3 lg:aspect-3/4"
+            aspectClass="aspect-4/3 lg:aspect-4/5"
           />
         </div>
 
