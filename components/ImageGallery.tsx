@@ -98,7 +98,7 @@ export default function ImageGallery({
 
       <div
         ref={stripRef}
-        className="grid grid-cols-4 md:flex md:flex-nowrap gap-2 md:gap-3 md:overflow-x-auto p-1.5 mt-3 scrollbar-styled"
+        className="flex gap-2 md:gap-3 overflow-x-auto p-1.5 mt-3 scrollbar-styled"
       >
         {images.map((image, index) => (
           <button
@@ -108,7 +108,7 @@ export default function ImageGallery({
             }}
             onClick={() => setActive(index)}
             aria-label={`Show photo ${index + 1}: ${image.caption}`}
-            className={`relative w-full aspect-square md:shrink-0 md:w-16 md:h-16 rounded-lg overflow-hidden transition-all duration-300 ${
+            className={`relative shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-lg overflow-hidden transition-all duration-300 ${
               index === active
                 ? "outline outline-2 outline-offset-2 outline-sage opacity-100"
                 : "opacity-60 hover:opacity-100"
