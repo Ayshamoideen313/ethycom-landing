@@ -164,7 +164,7 @@ export default function TrustStrip() {
         <div className="lg:sticky lg:top-24 lg:self-start">
           <ImageGallery
             images={workPhotos}
-            aspectClass="aspect-4/3 lg:aspect-4/5"
+            aspectClass="aspect-4/3 lg:aspect-video"
           />
         </div>
 
