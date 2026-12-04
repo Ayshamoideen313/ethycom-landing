@@ -22,12 +22,6 @@ const workPhotos: GalleryImage[] = [
   { src: "/electronics.png", caption: "Electronics available" },
   { src: "/furnitures.png", caption: "New arrivals" },
   { src: "/modern-furniture.png", caption: "Festive offers" },
-  { src: "/ethycom-logo-slide.png", caption: "Ethycom" },
-  { src: "/taglineslide.png", caption: "The Choice of Ethical Installment" },
-  { src: "/furniture.png", caption: "Furniture available" },
-  { src: "/electronics.png", caption: "Electronics available" },
-  { src: "/furnitures.png", caption: "New arrivals" },
-  { src: "/modern-furniture.png", caption: "Festive offers" },
 ];
 
 type Accent = "sage" | "slate";

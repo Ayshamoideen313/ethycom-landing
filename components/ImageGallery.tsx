@@ -11,7 +11,7 @@ export interface GalleryImage {
 interface ImageGalleryProps {
   images: GalleryImage[];
   aspectClass?: string;
-  autoPlayMs?: number;
+  autoPlayMs?: number; // 0 = no autoplay
 }
 
 export default function ImageGallery({
@@ -27,13 +27,14 @@ export default function ImageGallery({
   const goPrev = () =>
     setActive((prev) => (prev - 1 + images.length) % images.length);
 
+  // Optional autoplay; clicking anything restarts the timer
   useEffect(() => {
     if (!autoPlayMs || images.length < 2) return;
     const timer = setTimeout(goNext, autoPlayMs);
     return () => clearTimeout(timer);
   }, [active, autoPlayMs, images.length]);
 
-  // Keep the active thumbnail centred in the strip
+  // Keep the active thumbnail centred in the strip (strip only, not the page)
   useEffect(() => {
     const strip = stripRef.current;
     const thumb = thumbRefs.current[active];
@@ -44,14 +45,14 @@ export default function ImageGallery({
     });
   }, [active]);
 
+  // Only mount the current photo and its neighbours, so 20+ photos don't all load at once
   const isNear = (index: number) => {
     const diff = Math.abs(index - active);
     return diff <= 1 || diff >= images.length - 1;
   };
 
   return (
-    <div style={{ width: "100%", minWidth: 0, maxWidth: "100%" }}>
-      {/* Main image */}
+    <div className="overflow-hidden">
       <div
         className={`relative ${aspectClass} rounded-2xl overflow-hidden bg-background shadow-lg`}
       >
@@ -59,7 +60,7 @@ export default function ImageGallery({
           (image, index) =>
             isNear(index) && (
               <img
-                key={index}
+                key={image.src}
                 src={image.src}
                 alt={image.caption}
                 className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${
@@ -95,21 +96,19 @@ export default function ImageGallery({
         </div>
       </div>
 
-      {/* Thumbnail strip — scrollable, never expands the page */}
       <div
         ref={stripRef}
-        style={{ overflowX: "auto", maxWidth: "100%" }}
-        className="flex gap-2 md:gap-3 p-1.5 mt-3 scrollbar-styled"
+        className="grid grid-cols-4 md:flex md:flex-nowrap gap-2 md:gap-3 md:overflow-x-auto p-1.5 mt-3 scrollbar-styled"
       >
         {images.map((image, index) => (
           <button
-            key={index}
+            key={image.src}
             ref={(el) => {
               thumbRefs.current[index] = el;
             }}
             onClick={() => setActive(index)}
             aria-label={`Show photo ${index + 1}: ${image.caption}`}
-            className={`relative shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-lg overflow-hidden transition-all duration-300 ${
+            className={`relative w-full aspect-square md:shrink-0 md:w-16 md:h-16 rounded-lg overflow-hidden transition-all duration-300 ${
               index === active
                 ? "outline outline-2 outline-offset-2 outline-sage opacity-100"
                 : "opacity-60 hover:opacity-100"
